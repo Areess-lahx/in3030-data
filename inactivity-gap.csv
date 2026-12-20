@@ -1,0 +1,484 @@
+name,group,year,male,female
+Bahrain,Gulf states,2000,29.47,34.75
+Kuwait,Gulf states,2000,58.27,59.42
+Oman,Gulf states,2000,28.73,35.9
+Qatar,Gulf states,2000,41.58,53.48
+Saudi Arabia,Gulf states,2000,50.66,68.77
+UAE,Gulf states,2000,42.36,54.63
+Egypt,Rest of Middle East,2000,25.15,35.81
+Iran,Rest of Middle East,2000,22.17,36.17
+Iraq,Rest of Middle East,2000,38.6,42.8
+Jordan,Rest of Middle East,2000,26.65,25.58
+Lebanon,Rest of Middle East,2000,38.67,31.48
+Palestine,Rest of Middle East,2000,32.89,50.31
+Syria,Rest of Middle East,2000,26.98,34.56
+Turkey,Rest of Middle East,2000,29.39,47.82
+Yemen,Rest of Middle East,2000,17.57,24.55
+Africa (average),World region,2000,18.32,24.94
+Americas (average),World region,2000,24.27,32.95
+Eastern Mediterranean (average),World region,2000,28.66,37.29
+Europe (average),World region,2000,23.41,29.6
+South-East Asia (average),World region,2000,14.85,22.6
+Western Pacific (average),World region,2000,24.94,31.41
+Bahrain,Gulf states,2001,29.82,35.1
+Kuwait,Gulf states,2001,58.71,59.87
+Oman,Gulf states,2001,29.04,36.45
+Qatar,Gulf states,2001,42.07,54.01
+Saudi Arabia,Gulf states,2001,50.56,68.42
+UAE,Gulf states,2001,43.52,55.68
+Egypt,Rest of Middle East,2001,25.38,35.89
+Iran,Rest of Middle East,2001,22.76,37.1
+Iraq,Rest of Middle East,2001,38.82,43.64
+Jordan,Rest of Middle East,2001,26.93,25.64
+Lebanon,Rest of Middle East,2001,39.65,32.63
+Palestine,Rest of Middle East,2001,32.72,49.61
+Syria,Rest of Middle East,2001,27.27,34.88
+Turkey,Rest of Middle East,2001,29.74,48.13
+Yemen,Rest of Middle East,2001,17.75,24.85
+Africa (average),World region,2001,18.13,24.68
+Americas (average),World region,2001,24.57,33.38
+Eastern Mediterranean (average),World region,2001,28.94,37.61
+Europe (average),World region,2001,23.38,29.37
+South-East Asia (average),World region,2001,15.12,22.68
+Western Pacific (average),World region,2001,24.6,31.2
+Bahrain,Gulf states,2002,30.17,35.45
+Kuwait,Gulf states,2002,59.13,60.31
+Oman,Gulf states,2002,29.35,37.02
+Qatar,Gulf states,2002,42.56,54.54
+Saudi Arabia,Gulf states,2002,50.45,68.05
+UAE,Gulf states,2002,44.66,56.71
+Egypt,Rest of Middle East,2002,25.61,35.97
+Iran,Rest of Middle East,2002,23.36,38.04
+Iraq,Rest of Middle East,2002,39.04,44.49
+Jordan,Rest of Middle East,2002,27.22,25.69
+Lebanon,Rest of Middle East,2002,40.64,33.8
+Palestine,Rest of Middle East,2002,32.55,48.89
+Syria,Rest of Middle East,2002,27.56,35.21
+Turkey,Rest of Middle East,2002,30.09,48.45
+Yemen,Rest of Middle East,2002,17.94,25.17
+Africa (average),World region,2002,17.95,24.43
+Americas (average),World region,2002,24.86,33.82
+Eastern Mediterranean (average),World region,2002,29.22,37.95
+Europe (average),World region,2002,23.35,29.15
+South-East Asia (average),World region,2002,15.41,22.79
+Western Pacific (average),World region,2002,24.28,31.0
+Bahrain,Gulf states,2003,30.51,35.8
+Kuwait,Gulf states,2003,59.5,60.72
+Oman,Gulf states,2003,29.66,37.6
+Qatar,Gulf states,2003,43.04,55.06
+Saudi Arabia,Gulf states,2003,50.34,67.66
+UAE,Gulf states,2003,45.79,57.72
+Egypt,Rest of Middle East,2003,25.83,36.04
+Iran,Rest of Middle East,2003,23.97,38.98
+Iraq,Rest of Middle East,2003,39.25,45.34
+Jordan,Rest of Middle East,2003,27.49,25.74
+Lebanon,Rest of Middle East,2003,41.63,35.0
+Palestine,Rest of Middle East,2003,32.36,48.15
+Syria,Rest of Middle East,2003,27.86,35.53
+Turkey,Rest of Middle East,2003,30.43,48.75
+Yemen,Rest of Middle East,2003,18.14,25.5
+Africa (average),World region,2003,17.77,24.18
+Americas (average),World region,2003,25.16,34.26
+Eastern Mediterranean (average),World region,2003,29.5,38.28
+Europe (average),World region,2003,23.32,28.93
+South-East Asia (average),World region,2003,15.71,22.91
+Western Pacific (average),World region,2003,23.97,30.81
+Bahrain,Gulf states,2004,30.84,36.15
+Kuwait,Gulf states,2004,59.84,61.1
+Oman,Gulf states,2004,29.98,38.19
+Qatar,Gulf states,2004,43.52,55.57
+Saudi Arabia,Gulf states,2004,50.23,67.26
+UAE,Gulf states,2004,46.9,58.7
+Egypt,Rest of Middle East,2004,26.05,36.1
+Iran,Rest of Middle East,2004,24.58,39.92
+Iraq,Rest of Middle East,2004,39.46,46.2
+Jordan,Rest of Middle East,2004,27.76,25.78
+Lebanon,Rest of Middle East,2004,42.61,36.22
+Palestine,Rest of Middle East,2004,32.15,47.4
+Syria,Rest of Middle East,2004,28.15,35.86
+Turkey,Rest of Middle East,2004,30.75,49.04
+Yemen,Rest of Middle East,2004,18.35,25.84
+Africa (average),World region,2004,17.59,23.93
+Americas (average),World region,2004,25.45,34.71
+Eastern Mediterranean (average),World region,2004,29.78,38.61
+Europe (average),World region,2004,23.3,28.72
+South-East Asia (average),World region,2004,16.02,23.04
+Western Pacific (average),World region,2004,23.68,30.63
+Bahrain,Gulf states,2005,31.16,36.49
+Kuwait,Gulf states,2005,60.13,61.45
+Oman,Gulf states,2005,30.29,38.79
+Qatar,Gulf states,2005,43.99,56.07
+Saudi Arabia,Gulf states,2005,50.11,66.82
+UAE,Gulf states,2005,47.99,59.66
+Egypt,Rest of Middle East,2005,26.27,36.15
+Iran,Rest of Middle East,2005,25.19,40.85
+Iraq,Rest of Middle East,2005,39.65,47.06
+Jordan,Rest of Middle East,2005,28.01,25.81
+Lebanon,Rest of Middle East,2005,43.58,37.44
+Palestine,Rest of Middle East,2005,31.93,46.62
+Syria,Rest of Middle East,2005,28.43,36.19
+Turkey,Rest of Middle East,2005,31.06,49.31
+Yemen,Rest of Middle East,2005,18.56,26.19
+Africa (average),World region,2005,17.41,23.69
+Americas (average),World region,2005,25.75,35.18
+Eastern Mediterranean (average),World region,2005,30.06,38.94
+Europe (average),World region,2005,23.27,28.51
+South-East Asia (average),World region,2005,16.34,23.19
+Western Pacific (average),World region,2005,23.41,30.46
+Bahrain,Gulf states,2006,31.48,36.83
+Kuwait,Gulf states,2006,60.38,61.77
+Oman,Gulf states,2006,30.59,39.4
+Qatar,Gulf states,2006,44.45,56.57
+Saudi Arabia,Gulf states,2006,49.98,66.37
+UAE,Gulf states,2006,49.05,60.6
+Egypt,Rest of Middle East,2006,26.48,36.2
+Iran,Rest of Middle East,2006,25.79,41.77
+Iraq,Rest of Middle East,2006,39.83,47.92
+Jordan,Rest of Middle East,2006,28.24,25.83
+Lebanon,Rest of Middle East,2006,44.53,38.69
+Palestine,Rest of Middle East,2006,31.69,45.83
+Syria,Rest of Middle East,2006,28.72,36.51
+Turkey,Rest of Middle East,2006,31.35,49.56
+Yemen,Rest of Middle East,2006,18.79,26.55
+Africa (average),World region,2006,17.23,23.44
+Americas (average),World region,2006,26.04,35.65
+Eastern Mediterranean (average),World region,2006,30.32,39.27
+Europe (average),World region,2006,23.24,28.31
+South-East Asia (average),World region,2006,16.66,23.36
+Western Pacific (average),World region,2006,23.16,30.31
+Bahrain,Gulf states,2007,31.79,37.17
+Kuwait,Gulf states,2007,60.6,62.07
+Oman,Gulf states,2007,30.89,40.02
+Qatar,Gulf states,2007,44.9,57.06
+Saudi Arabia,Gulf states,2007,49.85,65.9
+UAE,Gulf states,2007,50.09,61.52
+Egypt,Rest of Middle East,2007,26.7,36.24
+Iran,Rest of Middle East,2007,26.4,42.68
+Iraq,Rest of Middle East,2007,40.01,48.79
+Jordan,Rest of Middle East,2007,28.46,25.84
+Lebanon,Rest of Middle East,2007,45.48,39.95
+Palestine,Rest of Middle East,2007,31.43,45.02
+Syria,Rest of Middle East,2007,29.0,36.84
+Turkey,Rest of Middle East,2007,31.62,49.81
+Yemen,Rest of Middle East,2007,19.03,26.92
+Africa (average),World region,2007,17.03,23.2
+Americas (average),World region,2007,26.33,36.13
+Eastern Mediterranean (average),World region,2007,30.59,39.61
+Europe (average),World region,2007,23.2,28.12
+South-East Asia (average),World region,2007,16.99,23.54
+Western Pacific (average),World region,2007,22.92,30.17
+Bahrain,Gulf states,2008,32.09,37.52
+Kuwait,Gulf states,2008,60.79,62.36
+Oman,Gulf states,2008,31.19,40.66
+Qatar,Gulf states,2008,45.35,57.54
+Saudi Arabia,Gulf states,2008,49.71,65.41
+UAE,Gulf states,2008,51.1,62.43
+Egypt,Rest of Middle East,2008,26.91,36.29
+Iran,Rest of Middle East,2008,27.0,43.6
+Iraq,Rest of Middle East,2008,40.18,49.66
+Jordan,Rest of Middle East,2008,28.67,25.86
+Lebanon,Rest of Middle East,2008,46.41,41.22
+Palestine,Rest of Middle East,2008,31.16,44.21
+Syria,Rest of Middle East,2008,29.28,37.17
+Turkey,Rest of Middle East,2008,31.89,50.06
+Yemen,Rest of Middle East,2008,19.28,27.31
+Africa (average),World region,2008,16.83,22.96
+Americas (average),World region,2008,26.63,36.62
+Eastern Mediterranean (average),World region,2008,30.85,39.94
+Europe (average),World region,2008,23.16,27.93
+South-East Asia (average),World region,2008,17.33,23.74
+Western Pacific (average),World region,2008,22.69,30.04
+Bahrain,Gulf states,2009,32.38,37.88
+Kuwait,Gulf states,2009,60.95,62.62
+Oman,Gulf states,2009,31.49,41.31
+Qatar,Gulf states,2009,45.78,58.02
+Saudi Arabia,Gulf states,2009,49.57,64.92
+UAE,Gulf states,2009,52.09,63.32
+Egypt,Rest of Middle East,2009,27.14,36.34
+Iran,Rest of Middle East,2009,27.61,44.51
+Iraq,Rest of Middle East,2009,40.34,50.54
+Jordan,Rest of Middle East,2009,28.86,25.88
+Lebanon,Rest of Middle East,2009,47.32,42.51
+Palestine,Rest of Middle East,2009,30.87,43.4
+Syria,Rest of Middle East,2009,29.55,37.52
+Turkey,Rest of Middle East,2009,32.15,50.3
+Yemen,Rest of Middle East,2009,19.55,27.71
+Africa (average),World region,2009,16.61,22.72
+Americas (average),World region,2009,26.92,37.12
+Eastern Mediterranean (average),World region,2009,31.11,40.29
+Europe (average),World region,2009,23.12,27.75
+South-East Asia (average),World region,2009,17.66,23.96
+Western Pacific (average),World region,2009,22.48,29.93
+Bahrain,Gulf states,2010,32.66,38.24
+Kuwait,Gulf states,2010,61.1,62.88
+Oman,Gulf states,2010,31.78,41.97
+Qatar,Gulf states,2010,46.2,58.49
+Saudi Arabia,Gulf states,2010,49.41,64.41
+UAE,Gulf states,2010,53.06,64.2
+Egypt,Rest of Middle East,2010,27.36,36.4
+Iran,Rest of Middle East,2010,28.21,45.43
+Iraq,Rest of Middle East,2010,40.49,51.42
+Jordan,Rest of Middle East,2010,29.03,25.9
+Lebanon,Rest of Middle East,2010,48.22,43.81
+Palestine,Rest of Middle East,2010,30.56,42.58
+Syria,Rest of Middle East,2010,29.83,37.87
+Turkey,Rest of Middle East,2010,32.39,50.54
+Yemen,Rest of Middle East,2010,19.82,28.13
+Africa (average),World region,2010,16.39,22.49
+Americas (average),World region,2010,27.22,37.63
+Eastern Mediterranean (average),World region,2010,31.36,40.63
+Europe (average),World region,2010,23.06,27.58
+South-East Asia (average),World region,2010,17.99,24.19
+Western Pacific (average),World region,2010,22.28,29.84
+Bahrain,Gulf states,2011,32.94,38.61
+Kuwait,Gulf states,2011,61.23,63.13
+Oman,Gulf states,2011,32.06,42.65
+Qatar,Gulf states,2011,46.6,58.96
+Saudi Arabia,Gulf states,2011,49.24,63.9
+UAE,Gulf states,2011,53.99,65.07
+Egypt,Rest of Middle East,2011,27.58,36.47
+Iran,Rest of Middle East,2011,28.82,46.35
+Iraq,Rest of Middle East,2011,40.63,52.31
+Jordan,Rest of Middle East,2011,29.18,25.91
+Lebanon,Rest of Middle East,2011,49.09,45.12
+Palestine,Rest of Middle East,2011,30.23,41.76
+Syria,Rest of Middle East,2011,30.09,38.22
+Turkey,Rest of Middle East,2011,32.63,50.78
+Yemen,Rest of Middle East,2011,20.1,28.56
+Africa (average),World region,2011,16.16,22.26
+Americas (average),World region,2011,27.51,38.15
+Eastern Mediterranean (average),World region,2011,31.61,40.99
+Europe (average),World region,2011,23.01,27.42
+South-East Asia (average),World region,2011,18.32,24.43
+Western Pacific (average),World region,2011,22.08,29.76
+Bahrain,Gulf states,2012,33.2,38.98
+Kuwait,Gulf states,2012,61.35,63.37
+Oman,Gulf states,2012,32.33,43.35
+Qatar,Gulf states,2012,46.99,59.41
+Saudi Arabia,Gulf states,2012,49.05,63.38
+UAE,Gulf states,2012,54.91,65.92
+Egypt,Rest of Middle East,2012,27.8,36.54
+Iran,Rest of Middle East,2012,29.43,47.28
+Iraq,Rest of Middle East,2012,40.76,53.19
+Jordan,Rest of Middle East,2012,29.31,25.93
+Lebanon,Rest of Middle East,2012,49.95,46.45
+Palestine,Rest of Middle East,2012,29.88,40.95
+Syria,Rest of Middle East,2012,30.36,38.58
+Turkey,Rest of Middle East,2012,32.87,51.02
+Yemen,Rest of Middle East,2012,20.4,29.02
+Africa (average),World region,2012,15.93,22.05
+Americas (average),World region,2012,27.81,38.68
+Eastern Mediterranean (average),World region,2012,31.85,41.35
+Europe (average),World region,2012,22.95,27.27
+South-East Asia (average),World region,2012,18.66,24.69
+Western Pacific (average),World region,2012,21.9,29.7
+Bahrain,Gulf states,2013,33.46,39.36
+Kuwait,Gulf states,2013,61.44,63.6
+Oman,Gulf states,2013,32.6,44.05
+Qatar,Gulf states,2013,47.36,59.85
+Saudi Arabia,Gulf states,2013,48.84,62.85
+UAE,Gulf states,2013,55.8,66.76
+Egypt,Rest of Middle East,2013,28.02,36.62
+Iran,Rest of Middle East,2013,30.05,48.22
+Iraq,Rest of Middle East,2013,40.89,54.08
+Jordan,Rest of Middle East,2013,29.42,25.94
+Lebanon,Rest of Middle East,2013,50.79,47.77
+Palestine,Rest of Middle East,2013,29.52,40.13
+Syria,Rest of Middle East,2013,30.62,38.95
+Turkey,Rest of Middle East,2013,33.11,51.27
+Yemen,Rest of Middle East,2013,20.7,29.48
+Africa (average),World region,2013,15.71,21.85
+Americas (average),World region,2013,28.12,39.21
+Eastern Mediterranean (average),World region,2013,32.09,41.71
+Europe (average),World region,2013,22.91,27.12
+South-East Asia (average),World region,2013,19.01,24.96
+Western Pacific (average),World region,2013,21.74,29.66
+Bahrain,Gulf states,2014,33.72,39.75
+Kuwait,Gulf states,2014,61.53,63.82
+Oman,Gulf states,2014,32.88,44.76
+Qatar,Gulf states,2014,47.73,60.29
+Saudi Arabia,Gulf states,2014,48.63,62.32
+UAE,Gulf states,2014,56.68,67.59
+Egypt,Rest of Middle East,2014,28.24,36.7
+Iran,Rest of Middle East,2014,30.7,49.17
+Iraq,Rest of Middle East,2014,41.02,54.96
+Jordan,Rest of Middle East,2014,29.53,25.96
+Lebanon,Rest of Middle East,2014,51.62,49.11
+Palestine,Rest of Middle East,2014,29.15,39.32
+Syria,Rest of Middle East,2014,30.89,39.33
+Turkey,Rest of Middle East,2014,33.35,51.52
+Yemen,Rest of Middle East,2014,21.03,29.97
+Africa (average),World region,2014,15.51,21.67
+Americas (average),World region,2014,28.43,39.75
+Eastern Mediterranean (average),World region,2014,32.33,42.08
+Europe (average),World region,2014,22.87,26.99
+South-East Asia (average),World region,2014,19.38,25.26
+Western Pacific (average),World region,2014,21.61,29.63
+Bahrain,Gulf states,2015,33.99,40.14
+Kuwait,Gulf states,2015,61.61,64.03
+Oman,Gulf states,2015,33.16,45.48
+Qatar,Gulf states,2015,48.09,60.71
+Saudi Arabia,Gulf states,2015,48.42,61.78
+UAE,Gulf states,2015,57.55,68.4
+Egypt,Rest of Middle East,2015,28.47,36.79
+Iran,Rest of Middle East,2015,31.37,50.13
+Iraq,Rest of Middle East,2015,41.15,55.83
+Jordan,Rest of Middle East,2015,29.63,25.98
+Lebanon,Rest of Middle East,2015,52.45,50.44
+Palestine,Rest of Middle East,2015,28.79,38.52
+Syria,Rest of Middle East,2015,31.17,39.71
+Turkey,Rest of Middle East,2015,33.59,51.77
+Yemen,Rest of Middle East,2015,21.37,30.46
+Africa (average),World region,2015,15.33,21.51
+Americas (average),World region,2015,28.75,40.29
+Eastern Mediterranean (average),World region,2015,32.59,42.46
+Europe (average),World region,2015,22.86,26.86
+South-East Asia (average),World region,2015,19.77,25.56
+Western Pacific (average),World region,2015,21.5,29.61
+Bahrain,Gulf states,2016,34.26,40.54
+Kuwait,Gulf states,2016,61.68,64.23
+Oman,Gulf states,2016,33.45,46.21
+Qatar,Gulf states,2016,48.46,61.12
+Saudi Arabia,Gulf states,2016,48.22,61.24
+UAE,Gulf states,2016,58.41,69.21
+Egypt,Rest of Middle East,2016,28.7,36.88
+Iran,Rest of Middle East,2016,32.07,51.1
+Iraq,Rest of Middle East,2016,41.28,56.7
+Jordan,Rest of Middle East,2016,29.72,26.0
+Lebanon,Rest of Middle East,2016,53.28,51.77
+Palestine,Rest of Middle East,2016,28.42,37.73
+Syria,Rest of Middle East,2016,31.45,40.1
+Turkey,Rest of Middle East,2016,33.84,52.02
+Yemen,Rest of Middle East,2016,21.73,30.97
+Africa (average),World region,2016,15.16,21.37
+Americas (average),World region,2016,29.08,40.83
+Eastern Mediterranean (average),World region,2016,32.85,42.84
+Europe (average),World region,2016,22.85,26.75
+South-East Asia (average),World region,2016,20.17,25.88
+Western Pacific (average),World region,2016,21.41,29.61
+Bahrain,Gulf states,2017,34.52,40.93
+Kuwait,Gulf states,2017,61.73,64.42
+Oman,Gulf states,2017,33.72,46.93
+Qatar,Gulf states,2017,48.79,61.51
+Saudi Arabia,Gulf states,2017,47.98,60.69
+UAE,Gulf states,2017,59.24,69.98
+Egypt,Rest of Middle East,2017,28.93,36.97
+Iran,Rest of Middle East,2017,32.75,52.06
+Iraq,Rest of Middle East,2017,41.4,57.54
+Jordan,Rest of Middle East,2017,29.8,26.02
+Lebanon,Rest of Middle East,2017,54.08,53.08
+Palestine,Rest of Middle East,2017,28.04,36.93
+Syria,Rest of Middle East,2017,31.73,40.48
+Turkey,Rest of Middle East,2017,34.08,52.27
+Yemen,Rest of Middle East,2017,22.09,31.48
+Africa (average),World region,2017,15.02,21.24
+Americas (average),World region,2017,29.42,41.37
+Eastern Mediterranean (average),World region,2017,33.11,43.21
+Europe (average),World region,2017,22.87,26.65
+South-East Asia (average),World region,2017,20.59,26.2
+Western Pacific (average),World region,2017,21.35,29.62
+Bahrain,Gulf states,2018,34.76,41.32
+Kuwait,Gulf states,2018,61.75,64.58
+Oman,Gulf states,2018,33.97,47.64
+Qatar,Gulf states,2018,49.1,61.88
+Saudi Arabia,Gulf states,2018,47.72,60.12
+UAE,Gulf states,2018,60.04,70.74
+Egypt,Rest of Middle East,2018,29.13,37.06
+Iran,Rest of Middle East,2018,33.39,53.0
+Iraq,Rest of Middle East,2018,41.5,58.37
+Jordan,Rest of Middle East,2018,29.84,26.03
+Lebanon,Rest of Middle East,2018,54.85,54.38
+Palestine,Rest of Middle East,2018,27.64,36.14
+Syria,Rest of Middle East,2018,31.99,40.86
+Turkey,Rest of Middle East,2018,34.29,52.51
+Yemen,Rest of Middle East,2018,22.45,31.99
+Africa (average),World region,2018,14.9,21.13
+Americas (average),World region,2018,29.77,41.91
+Eastern Mediterranean (average),World region,2018,33.35,43.58
+Europe (average),World region,2018,22.89,26.56
+South-East Asia (average),World region,2018,21.02,26.54
+Western Pacific (average),World region,2018,21.3,29.65
+Bahrain,Gulf states,2019,34.99,41.7
+Kuwait,Gulf states,2019,61.75,64.74
+Oman,Gulf states,2019,34.22,48.34
+Qatar,Gulf states,2019,49.4,62.23
+Saudi Arabia,Gulf states,2019,47.45,59.55
+UAE,Gulf states,2019,60.82,71.48
+Egypt,Rest of Middle East,2019,29.33,37.14
+Iran,Rest of Middle East,2019,34.01,53.93
+Iraq,Rest of Middle East,2019,41.59,59.18
+Jordan,Rest of Middle East,2019,29.88,26.05
+Lebanon,Rest of Middle East,2019,55.61,55.67
+Palestine,Rest of Middle East,2019,27.23,35.36
+Syria,Rest of Middle East,2019,32.24,41.24
+Turkey,Rest of Middle East,2019,34.49,52.75
+Yemen,Rest of Middle East,2019,22.81,32.51
+Africa (average),World region,2019,14.79,21.04
+Americas (average),World region,2019,30.13,42.44
+Eastern Mediterranean (average),World region,2019,33.59,43.95
+Europe (average),World region,2019,22.93,26.48
+South-East Asia (average),World region,2019,21.46,26.88
+Western Pacific (average),World region,2019,21.28,29.69
+Bahrain,Gulf states,2020,35.23,42.09
+Kuwait,Gulf states,2020,61.75,64.88
+Oman,Gulf states,2020,34.47,49.04
+Qatar,Gulf states,2020,49.69,62.56
+Saudi Arabia,Gulf states,2020,47.19,58.97
+UAE,Gulf states,2020,61.59,72.2
+Egypt,Rest of Middle East,2020,29.54,37.23
+Iran,Rest of Middle East,2020,34.64,54.84
+Iraq,Rest of Middle East,2020,41.68,59.97
+Jordan,Rest of Middle East,2020,29.93,26.07
+Lebanon,Rest of Middle East,2020,56.36,56.94
+Palestine,Rest of Middle East,2020,26.83,34.58
+Syria,Rest of Middle East,2020,32.51,41.62
+Turkey,Rest of Middle East,2020,34.71,52.97
+Yemen,Rest of Middle East,2020,23.18,33.04
+Africa (average),World region,2020,14.71,20.96
+Americas (average),World region,2020,30.5,42.98
+Eastern Mediterranean (average),World region,2020,33.84,44.31
+Europe (average),World region,2020,22.98,26.42
+South-East Asia (average),World region,2020,21.91,27.22
+Western Pacific (average),World region,2020,21.28,29.73
+Bahrain,Gulf states,2021,35.48,42.47
+Kuwait,Gulf states,2021,61.75,65.01
+Oman,Gulf states,2021,34.73,49.74
+Qatar,Gulf states,2021,49.98,62.88
+Saudi Arabia,Gulf states,2021,46.92,58.38
+UAE,Gulf states,2021,62.36,72.91
+Egypt,Rest of Middle East,2021,29.75,37.31
+Iran,Rest of Middle East,2021,35.28,55.75
+Iraq,Rest of Middle East,2021,41.79,60.75
+Jordan,Rest of Middle East,2021,29.97,26.09
+Lebanon,Rest of Middle East,2021,57.1,58.19
+Palestine,Rest of Middle East,2021,26.44,33.82
+Syria,Rest of Middle East,2021,32.78,41.99
+Turkey,Rest of Middle East,2021,34.92,53.2
+Yemen,Rest of Middle East,2021,23.58,33.56
+Africa (average),World region,2021,14.65,20.89
+Americas (average),World region,2021,30.88,43.52
+Eastern Mediterranean (average),World region,2021,34.09,44.67
+Europe (average),World region,2021,23.04,26.36
+South-East Asia (average),World region,2021,22.38,27.58
+Western Pacific (average),World region,2021,21.29,29.79
+Bahrain,Gulf states,2022,35.73,42.85
+Kuwait,Gulf states,2022,61.74,65.14
+Oman,Gulf states,2022,34.99,50.43
+Qatar,Gulf states,2022,50.27,63.19
+Saudi Arabia,Gulf states,2022,46.67,57.8
+UAE,Gulf states,2022,63.12,73.6
+Egypt,Rest of Middle East,2022,29.98,37.41
+Iran,Rest of Middle East,2022,35.91,56.65
+Iraq,Rest of Middle East,2022,41.89,61.51
+Jordan,Rest of Middle East,2022,30.02,26.12
+Lebanon,Rest of Middle East,2022,57.84,59.42
+Palestine,Rest of Middle East,2022,26.06,33.07
+Syria,Rest of Middle East,2022,33.06,42.37
+Turkey,Rest of Middle East,2022,35.15,53.42
+Yemen,Rest of Middle East,2022,23.99,34.09
+Africa (average),World region,2022,14.6,20.84
+Americas (average),World region,2022,31.27,44.05
+Eastern Mediterranean (average),World region,2022,34.35,45.03
+Europe (average),World region,2022,23.13,26.32
+South-East Asia (average),World region,2022,22.86,27.93
+Western Pacific (average),World region,2022,21.33,29.86
